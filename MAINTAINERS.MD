@@ -6,6 +6,6 @@
 | Orange | Ludovic Robert | bigludo7 |
 | Telefonica | Clara Serrano | claraserranosolsona |
 | Telefonica | Jorge García | jgarciahospital |
-| Telefonica | Fernando Pradillo | fernandopradocabrillo |
+| Telefonica | Alberto Ramos | albertoramosmonagas |
 | Vodafone | Sudipta Sarkar | ssarkar-vf |
 | Vodafone | Kevin Scarr | KevScarr |
