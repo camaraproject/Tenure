@@ -5,11 +5,11 @@
 <a href="https://github.com/camaraproject/Tenure" title="Repo Size"><img src="https://img.shields.io/github/repo-size/camaraproject/Tenure?style=plastic"></a>
 <a href="https://github.com/camaraproject/Tenure/blob/main/LICENSE" title="License"><img src="https://img.shields.io/badge/License-Apache%202.0-green.svg?style=plastic"></a>
 <a href="https://github.com/camaraproject/Tenure/releases/latest" title="Latest Release"><img src="https://img.shields.io/github/release/camaraproject/Tenure?style=plastic"></a>
-<a href="https://github.com/camaraproject/Governance/blob/main/ProjectStructureAndRoles.md" title="Sandbox API Repository"><img src="https://img.shields.io/badge/Sandbox%20API%20Repository-yellow?style=plastic"></a>
+<a href="https://github.com/camaraproject/Governance/blob/main/ProjectStructureAndRoles.md" title="Incubating API Repository"><img src="https://img.shields.io/badge/Incubating%20API%20Repository-green?style=plastic"></a>
 
 # Tenure
 
-Sandbox API Repository to describe, develop, document, and test the Tenure Service API(s) within the Sub Project [Know Your Customer (KYC)](https://lf-camaraproject.atlassian.net/wiki/x/I4DGB).
+Incubating API Repository to evolve and maintain the definitions and documentation of the Tenure Service API(s) within the Sub Project [Know Your Customer (KYC)](https://lf-camaraproject.atlassian.net/wiki/x/I4DGB).
 
 * API Repository [wiki page](https://lf-camaraproject.atlassian.net/wiki/x/ZIDGB)
 
@@ -19,6 +19,7 @@ Sandbox API Repository to describe, develop, document, and test the Tenure Servi
   * Establish a level of trust for a given network subscription identifier (e.g. phone number) by verifying the period of time (i.e. "tenure") for which the end user currently allocated that identifier has been associated with it by their current network operator.
 * Describe, develop, document, and test the APIs
 * Started: May 2024
+* Incubating stage since: December 2026
 
 <!-- CAMARA:RELEASE-INFO:START -->
 <!-- The following section is automatically maintained by the CAMARA project-administration tooling: https://github.com/camaraproject/project-administration -->
